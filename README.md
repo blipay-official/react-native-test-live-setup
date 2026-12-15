@@ -7,7 +7,7 @@ single `git fetch` brings it into this same folder (same dependencies, nothing t
 
 ## Prerequisites
 
-- Node 20+
+- Node 20.19+ (or 22.12+)
 - Android: Android Studio with an emulator, JDK 17+ and `ANDROID_HOME` set
 - iOS (macOS only): Xcode 26.0+ with an iPhone simulator, and CocoaPods
 
